@@ -1,2 +1,2 @@
 # Choklad-Webbsida
-Skol uppgift inom arbete med github och webbutveckling. 
+Skol-uppgift inom arbete med github och webbutveckling. 
